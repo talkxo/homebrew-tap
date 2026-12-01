@@ -6,6 +6,15 @@
     <description>Updates for Tenet on the Mac.</description>
     <language>en</language>
     <item>
+      <title>Tenet 1.19</title>
+      <pubDate>Tue, 01 Dec 2026 19:32:57 GMT</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>1.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>⌘K now opens the command palette. In 1.18 the shortcut didn&#x27;t reach it; it&#x27;s also in the View menu.</p><p>Thin scroll bars that fade away, everywhere in Tenet, instead of a permanent grey track.</p><p>The floating pill keeps clear of the window&#x27;s edge.</p>]]></description>
+      <enclosure url="https://github.com/talkxo/homebrew-tap/releases/download/v1.19/Tenet-1.19.dmg" type="application/octet-stream" sparkle:edSignature="zSWEfbZpOyz0mnZrB8Mfyp/2Mh4kQdJ7YvOmBtCiDdMYMukToikvgINPSHYlsR1Nmx5EoOE2ix9GTrz1VWokDw==" length="10270441"/>
+    </item>
+    <item>
       <title>Tenet 1.18</title>
       <pubDate>Tue, 01 Dec 2026 18:56:41 GMT</pubDate>
       <sparkle:version>10</sparkle:version>
