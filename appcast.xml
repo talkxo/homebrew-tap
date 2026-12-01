@@ -6,6 +6,15 @@
     <description>Updates for Tenet on the Mac.</description>
     <language>en</language>
     <item>
+      <title>Tenet 1.20</title>
+      <pubDate>Tue, 01 Dec 2026 20:17:56 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>1.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A welcome tour: what Tenet does, then setting up suggested tags, the tenet command for AI agents, and the two switches that decide what agents may do with your notes, explained plainly.</p><p>It shows once after this update. Settings › General › Restart Onboarding… shows it again.</p>]]></description>
+      <enclosure url="https://github.com/talkxo/homebrew-tap/releases/download/v1.20/Tenet-1.20.dmg" type="application/octet-stream" sparkle:edSignature="uv0hSjdmJsPz3E+81aSe817AytCR0+0kUUbkM4YtATvyMC+Q+1M4tceqe8L92VDV3YzpYXqL1Ysv2B+wibK+Aw==" length="10717833"/>
+    </item>
+    <item>
       <title>Tenet 1.19</title>
       <pubDate>Tue, 01 Dec 2026 19:32:57 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
