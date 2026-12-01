@@ -4,8 +4,8 @@
 # Homebrew cask for Tenet, published as Casks/tenet.rb in the public tap
 # talkxo/homebrew-tap: brew install --cask talkxo/tap/tenet. The disk image is a release there.
 cask "tenet" do
-  version "1.16"
-  sha256 "38a8fb1ae15b52e11f59aae431c3c5a817b294f7975bca0488d1f5230a22b318"
+  version "1.17"
+  sha256 "df2cd43ada84da66654c48da999e257f77f0d772230f651abdb052bf5cf6a9b4"
 
   url "https://github.com/talkxo/homebrew-tap/releases/download/v#{version}/Tenet-#{version}.dmg"
   name "Tenet"

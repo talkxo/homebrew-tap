@@ -6,6 +6,15 @@
     <description>Updates for Tenet on the Mac.</description>
     <language>en</language>
     <item>
+      <title>Tenet 1.17</title>
+      <pubDate>Tue, 01 Dec 2026 18:25:54 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>1.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>A filled-in About page in Settings: what Tenet is, how it updates, where to get it, and the credits behind a small link at the end.</p>]]></description>
+      <enclosure url="https://github.com/talkxo/homebrew-tap/releases/download/v1.17/Tenet-1.17.dmg" type="application/octet-stream" sparkle:edSignature="aWSOONg4a/rlFRTp9VO+27rFPdGsHkdyqJkULulEwAMYqqN0+YjB5ox0lJEv61ER5zeThOAevhgco8nzHV4eAQ==" length="10138931"/>
+    </item>
+    <item>
       <title>Tenet 1.16</title>
       <pubDate>Tue, 01 Dec 2026 18:15:19 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
