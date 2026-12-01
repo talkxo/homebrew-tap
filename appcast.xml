@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Tenet</title>
+    <link>https://github.com/talkxo/homebrew-tap</link>
+    <description>Updates for Tenet on the Mac.</description>
+    <language>en</language>
+    <item>
+      <title>Tenet 1.16</title>
+      <pubDate>Tue, 01 Dec 2026 18:15:19 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>1.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Updates: Tenet now checks for new versions once a day and offers to install them (Tenet › Check for Updates…).</p><p>Move to My Notes, on a note made by an AI agent, now asks which of your tags it goes under, and the move sticks.</p><p>Suggested tags can come from Claude Code, Codex or your own API key, beside Apple Intelligence.</p>]]></description>
+      <enclosure url="https://github.com/talkxo/homebrew-tap/releases/download/v1.16/Tenet-1.16.dmg" type="application/octet-stream" sparkle:edSignature="/Fax70pgcWUoN0DFr7p3HYvRIb8OIUY/5ftMytNPnbA4e1LTfPEDnSvrYUzyD2kvlntJyJPZdn4mS1D6y0pODA==" length="10088952"/>
+    </item>
+  </channel>
+</rss>
