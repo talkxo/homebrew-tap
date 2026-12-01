@@ -6,6 +6,15 @@
     <description>Updates for Tenet on the Mac.</description>
     <language>en</language>
     <item>
+      <title>Tenet 1.18</title>
+      <pubDate>Tue, 01 Dec 2026 18:56:41 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>1.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Press ⌘K for the new command palette: find notes, tags and anything Tenet can do from one field, keyboard first.</p><p>Tenet is in the menu bar too, with New Note, Search and your recent notes. You can turn it off in Settings › General.</p><p>Search in the list moves to ⌥⌘F.</p>]]></description>
+      <enclosure url="https://github.com/talkxo/homebrew-tap/releases/download/v1.18/Tenet-1.18.dmg" type="application/octet-stream" sparkle:edSignature="fnkpvjHnUUVU1SDP5UgbqebT8CKk1wMYfWRAi/utHX0LObhGbvnMLEIFPSBV8+gEgskW4J/k8LZQAMD1d5eyDQ==" length="10270545"/>
+    </item>
+    <item>
       <title>Tenet 1.17</title>
       <pubDate>Tue, 01 Dec 2026 18:25:54 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
